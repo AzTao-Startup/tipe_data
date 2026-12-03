@@ -1,4 +1,4 @@
-nama = "Upin" #str (teks)
+nama = "Azman" #str (teks)
 nim = "220602052" #str
 prodi = "teknik informatika" #str
 thn_masuk= 2022 #int (bil. bulat)
